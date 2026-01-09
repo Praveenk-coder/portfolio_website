@@ -1,0 +1,30 @@
+import Navbar from "./components/Navbar";
+import Hero from "./sections/Hero";
+import About from "./sections/About";
+import Skills from "./sections/Skills";
+import Projects from "./sections/Projects";
+import Education from "./sections/Education";
+import Certifications from "./sections/Certifications";
+import Contact from "./sections/Contact";
+import Footer from "./components/Footer";
+import ScrollToTop from "./components/ScrollToTop";
+
+
+function App() {
+  return (
+    <>
+      <Navbar />
+      <Hero />
+      <About />
+      <Skills />
+      <Projects />
+      <Education />
+      <Certifications />
+      <Contact />
+      <Footer />
+      <ScrollToTop />
+    </>
+  );
+}
+
+export default App;
